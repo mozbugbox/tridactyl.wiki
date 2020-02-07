@@ -40,7 +40,8 @@ git branch: `mozbugbox/tridactyl#chinese-input-method-hintchars`
 ###
 &#x1F34E;
 ```diff
--  请在扩展设定中 🍎关闭自动更新🍎 Tridactyl扩展，否则官方升级会自动覆盖修改后的扩展
+- 请在扩展设定中 🍎关闭自动更新🍎 Tridactyl扩展，否则官方升级
+- 会自动覆盖修改后的扩展
 ```
 
 
