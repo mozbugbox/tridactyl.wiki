@@ -6,7 +6,7 @@
   1. 使用以下程序从输入法数据生成 `immatcher_table.json` 文件:
 
         https://gitlab.com/mozbugbox/im-matcher/-/wikis/pages
-  2. 把上述 json 文件复制到 `~/.local/share/im-matcher/` 目录下。**注意文件名称需要去掉输入法标签**。
+  2. 把上述 json 文件复制到 `$XDG_DATA_HOME/im-matcher`(Linux: `~/.local/share/im-matcher/`) 目录下。**注意文件名称需要去掉输入法标签**。
   3. 重新启动 firefox
 
 例如使用郑码输入法：
