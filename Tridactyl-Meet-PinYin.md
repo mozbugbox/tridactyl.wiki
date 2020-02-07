@@ -38,8 +38,17 @@ git branch: `mozbugbox/tridactyl#chinese-input-method-hintchars`
 
 ## 安装
 ###
-编译好的未签名扩展包: [Chinese input method hintchars](https://github.com/mozbugbox/tridactyl/releases)
-### 编译 tridactyl
+&#x1F34E;
+```diff
+-  请在扩展设定中 🍎关闭自动更新🍎 Tridactyl扩展，否则官方升级会自动覆盖修改后的扩展
+```
+
+
+### 编译好的未签名扩展包
+
+ [Tridactyl with Chinese input method hintchars](https://github.com/mozbugbox/tridactyl/releases)
+
+### 自行编译 Tridactyl
 使用 git 的 `chinese-input-method-hintchars` 分支进行编译。
 
 编译步骤参看 [readme.md](https://github.com/mozbugbox/tridactyl/blob/chinese-input-method-hintchars/readme.md)文件。
